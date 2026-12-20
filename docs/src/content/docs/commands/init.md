@@ -31,4 +31,4 @@ witch init <zsh|bash|fish>
 
 ## Source
 
-See [init.go](https://github.com/imdevan/witch/blob/main/cmd/witch/init.go) for implementation details.
+See [config_init.go](https://github.com/imdevan/witch/blob/main/cmd/witch/config_init.go) for implementation details.
